@@ -1,0 +1,107 @@
+:root {
+  background: #f6f3e9;
+  color: #fff5e5;
+  font-family: system-ui, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+}
+main {
+  position: fixed;
+  left: 50%;
+  top: calc(50% - 40px);
+  transform: translate(-50%, -50%);
+  width: min(calc(100vw - 28px), calc((100svh - 112px) * 16 / 9));
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(48, 45, 39, 0.16);
+}
+.playback {
+  position: fixed;
+  left: 50%;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(760px, calc(100% - 28px));
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid #ffffff26;
+  border-radius: 14px;
+  background: #1d2230d4;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #fff5e5;
+  font: 13px/1.4 system-ui, sans-serif;
+  transition: opacity 0.18s ease;
+}
+.playback.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+.playback:focus-within {
+  opacity: 1;
+  pointer-events: auto;
+}
+.playback button {
+  flex: 0 0 56px;
+  padding: 7px 0;
+  border: 0;
+  border-radius: 7px;
+  background: #ffffff18;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.playback button:hover {
+  background: #ffffff2e;
+}
+#play-speed {
+  flex-basis: 46px;
+}
+.playback input {
+  --progress: 0%;
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  height: 26px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+.playback input::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 4px;
+  background: linear-gradient(to right, #f2cf65 var(--progress), #ffffff38 var(--progress));
+}
+.playback input::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: #fff2d9;
+}
+.playback output {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .playback {
+    transition: none;
+  }
+}
+@media (hover: none) {
+  .playback.is-hidden {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}

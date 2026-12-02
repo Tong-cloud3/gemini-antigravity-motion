@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+out/
+
+# Local caches & temporary files
+_font_cache/
+_qc_tmp/
+_soundtrack_tmp.wav
+*.tmp.*
+.env
+.env.*
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,67 @@
+{
+  "bpm": 120,
+  "fps": 30,
+  "frames": 900,
+  "opening": {
+    "logoCollision": 0.25,
+    "sketchStart": 0.32,
+    "panelsIn": 0.75,
+    "phonePop": 1.0,
+    "duoLand": 1.5,
+    "highFive": 1.75
+  },
+  "moduleGrabs": [
+    { "id": "plan", "actor": "gem", "start": 1.98, "slam": 2.5, "end": 2.74 },
+    { "id": "code", "actor": "agy", "start": 2.48, "slam": 3.0, "end": 3.24 },
+    { "id": "motion", "actor": "gem", "start": 2.98, "slam": 3.5, "end": 3.74 },
+    { "id": "live", "actor": "agy", "start": 3.48, "slam": 4.0, "end": 4.3 }
+  ],
+  "cutSequence": {
+    "bugAlert": 5.25,
+    "lowpassStart": 6.18,
+    "cut1": 6.25,
+    "cut2": 6.5,
+    "grab": 6.76,
+    "throwStart": 6.84,
+    "poof": 7.25,
+    "snapStart": 7.28,
+    "snapSlam": 7.5,
+    "lowpassEnd": 7.5
+  },
+  "skillGrabs": [
+    { "id": "arch", "actor": "gem", "start": 8.22, "slam": 9.0, "end": 9.36, "tag": "连线!" },
+    { "id": "test", "actor": "agy", "start": 9.22, "slam": 10.0, "end": 10.36, "tag": "校验!" },
+    { "id": "motionFx", "actor": "gem", "start": 10.22, "slam": 11.0, "end": 11.4, "tag": "加速!" }
+  ],
+  "typingFix": {
+    "start": 12.0,
+    "ctrlZSlam": 13.5,
+    "retypeStart": 13.95,
+    "stampSlam": 14.5
+  },
+  "sliders": {
+    "thinkStart": 15.75,
+    "thinkEnd": 16.65,
+    "speedStart": 16.8,
+    "speedPeak": 17.5,
+    "speedSettle": 18.0,
+    "bounceStart": 18.15,
+    "bounceEnd": 18.95,
+    "gravityStart": 19.0,
+    "gravityEnd": 19.85
+  },
+  "drop": {
+    "start": 20.0,
+    "end": 23.5
+  },
+  "deploy": {
+    "press": 24.0,
+    "done": 25.5
+  },
+  "ending": {
+    "start": 25.75,
+    "full": 26.5,
+    "resolve": 28.85,
+    "settle": 29.4
+  }
+}

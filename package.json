@@ -1,0 +1,27 @@
+{
+  "name": "gemini-antigravity-motion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hand-drawn 30s Gemini x Antigravity duo collaboration animation (1080p MP4 + offline interactive HTML player)",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "check": "tsc --noEmit",
+    "build:preview": "node scripts/build-preview.mjs",
+    "render": "node scripts/render-mp4.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.438",
+    "@remotion/player": "4.0.438",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.438"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.2"
+  }
+}
